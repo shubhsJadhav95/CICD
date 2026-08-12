@@ -52,7 +52,7 @@ controller:
     create: true
     name: ebs-csi-controller-sa
     annotations:
-      eks.amazonaws.com/role-arn: arn:aws:iam::797111435256:role/AmazonEKS_EBS_CSI_DriverRole
+      eks.amazonaws.com/role-arn: arn:aws:iam::431618680847:role/AmazonEKS_EBS_CSI_DriverRole
 ```
 ```
 helm upgrade --install aws-ebs-csi-driver aws-ebs-csi-driver/aws-ebs-csi-driver \
@@ -97,7 +97,7 @@ metadata:
     kubernetes.io/ingress.class: alb
     alb.ingress.kubernetes.io/scheme: internet-facing
     alb.ingress.kubernetes.io/target-type: ip
-    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-1:797111435256:certificate/d83e36ad-c6b5-43da-aefe-844cf88a67de
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-1:431618680847:certificate/d83e36ad-c6b5-43da-aefe-844cf88a67de
     alb.ingress.kubernetes.io/listen-ports: '[{"HTTPS":443},{"HTTP":80}]'
     alb.ingress.kubernetes.io/ssl-redirect: "443"
     alb.ingress.kubernetes.io/group.name: one8pulse-internet-lb

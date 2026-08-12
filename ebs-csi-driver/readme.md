@@ -21,7 +21,7 @@ eksctl create iamserviceaccount \
 aws eks create-addon \
   --cluster-name one8pulse-stage-eks \
   --addon-name aws-ebs-csi-driver \
-  --service-account-role-arn arn:aws:iam::797111435256:role/AmazonEKS_EBS_CSI_DriverRole \
+  --service-account-role-arn arn:aws:iam::431618680847:role/AmazonEKS_EBS_CSI_DriverRole \
   --region us-east-1
 ```
 ### Deploy Driver Documentation
@@ -49,7 +49,7 @@ controller:
     create: true
     name: ebs-csi-controller-sa
     annotations:
-      eks.amazonaws.com/role-arn: arn:aws:iam::797111435256:role/AmazonEKS_EBS_CSI_DriverRole
+      eks.amazonaws.com/role-arn: arn:aws:iam::431618680847:role/AmazonEKS_EBS_CSI_DriverRole
 ```
 ```
 helm upgrade --install aws-ebs-csi-driver aws-ebs-csi-driver/aws-ebs-csi-driver \

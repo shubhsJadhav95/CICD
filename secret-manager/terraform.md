@@ -18,7 +18,7 @@ aws eks describe-cluster --name <YOUR-CLUSTER-NAME> --query "cluster.identity.oi
     {
       "Effect": "Allow",
       "Principal": {
-        "Federated": "arn:aws:iam::797111435256:oidc-provider/YOUR_ACTUAL_OIDC_URL_HERE"
+        "Federated": "arn:aws:iam::431618680847:oidc-provider/YOUR_ACTUAL_OIDC_URL_HERE"
       },
       "Action": "sts:AssumeRoleWithWebIdentity",
       "Condition": {
